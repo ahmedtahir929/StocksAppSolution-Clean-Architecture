@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="StocksApp.Core/StocksApp.Core.csproj" />
+    <Project Path="StocksApp.Infrastructure/StocksApp.Infrastructure.csproj" />
+    <Project Path="StocksApp.UI/StocksApp.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="StocksApp.ControllerTests/StocksApp.ControllerTests.csproj" />
+    <Project Path="StocksApp.IntegrationTests/StocksApp.IntegrationTests.csproj" />
+    <Project Path="StocksApp.ServiceTests/StocksApp.ServiceTests.csproj" />
+  </Folder>
+</Solution>
